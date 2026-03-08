@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description"
+        content="Comprehensive wedding services including planning, photography, venues, catering, and decoration.">
+    <title>Our Services - Lovora</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/images/logo.png">
+
+    <!-- Stylesheet -->
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <!-- Logo -->
+                <a href="../index.html" class="logo">
+                    <img src="../assets/images/logo.png" alt="Lovora Logo" width="32" height="32"
+                        style="border-radius: var(--radius-sm); object-fit: cover;">
+                    <span>Lovora</span>
+                </a>
+
+                <!-- Navigation Menu -->
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="../index.html" class="nav-link">Home-1</a></li>
+                    <li><a href="../home-2.html" class="nav-link">Home-2</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Dashboard <span class="dropdown-icon">▼</span></a>
+                        <div class="dropdown-menu">
+                            <a href="dashboard.html" class="dropdown-item">User Dashboard</a>
+                            <a href="admin-dashboard.html" class="dropdown-item">Admin Dashboard</a>
+                        </div>
+                    </li>
+                </ul>
+
+                <!-- Navigation Actions -->
+                <div class="nav-actions">
+                    <button id="rtlToggle" class="theme-toggle" aria-label="Toggle RTL/LTR"
+                        title="Switch Layout Direction">
+                        <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0 1 12 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 0 1 3 12c0-1.605.42-3.113 1.157-4.418" />
+                        </svg>
+                    </button>
+                    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
+                        </svg>
+                    </button>
+                    <a href="login.html" class="btn btn-primary">Get Started</a>
+                    <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- PAGE HEADER -->
+    <section class="section section-alt">
+        <div class="container text-center">
+            <span class="badge badge-accent">Our Services</span>
+            <h1 class="mt-3">Complete Wedding Solutions</h1>
+            <p style="max-width: 700px; margin: 1.5rem auto 0; font-size: 1.125rem; color: var(--color-text-light);">
+                From intimate gatherings to grand celebrations, we offer comprehensive services to make your wedding
+                perfect
+            </p>
+        </div>
+    </section>
+
+    <!-- FILTER BUTTONS -->
+    <section class="section">
+        <div class="container">
+            <div class="flex-center gap-md" style="flex-wrap: wrap; margin-bottom: 3rem;">
+                <button class="btn btn-outline filter-btn active" data-filter="all">All Services</button>
+                <button class="btn btn-outline filter-btn" data-filter="planning">Planning</button>
+                <button class="btn btn-outline filter-btn" data-filter="photography">Photography</button>
+                <button class="btn btn-outline filter-btn" data-filter="venue">Venues</button>
+                <button class="btn btn-outline filter-btn" data-filter="catering">Catering</button>
+                <button class="btn btn-outline filter-btn" data-filter="decor">Decor</button>
+            </div>
+
+            <!-- SERVICES GRID -->
+            <div class="grid grid-3">
+                <!-- Wedding Planning -->
+                <div class="card service-card-premium fade-in" data-category="planning">
+                    <div class="card-img-wrapper">
+                        <img src="../assets/images/service-planning.png" alt="Wedding Planning" class="card-img">
+                        <span class="service-badge">Planning</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Full Wedding Planning</h3>
+                        <p class="card-description">Complete planning services from concept to execution. We handle
+                            every detail so you can enjoy your engagement.</p>
+                        <ul class="service-feature-list">
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Unlimited consultations</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Vendor coordination</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Budget management</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Timeline creation</li>
+                        </ul>
+                    </div>
+                    <div class="service-footer">
+                        <a href="service-details.html" class="btn btn-primary service-premium-btn">Learn More
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path d="M9 18l6-6-6-6" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Photography -->
+                <div class="card service-card-premium fade-in" data-category="photography">
+                    <div class="card-img-wrapper">
+                        <img src="../assets/images/service-photography.png" alt="Photography" class="card-img">
+                        <span class="service-badge">Photography</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Wedding Photography</h3>
+                        <p class="card-description">Professional photographers capturing every precious moment with
+                            artistic excellence and attention to detail.</p>
+                        <ul class="service-feature-list">
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Full day coverage</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Edited high-res images</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Online gallery</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Engagement session</li>
+                        </ul>
+                    </div>
+                    <div class="service-footer">
+                        <a href="service-details.html" class="btn btn-primary service-premium-btn">Learn More
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path d="M9 18l6-6-6-6" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Venue Selection -->
+                <div class="card service-card-premium fade-in" data-category="venue">
+                    <div class="card-img-wrapper">
+                        <img src="../assets/images/service-venue.png" alt="Venue Selection" class="card-img">
+                        <span class="service-badge">Venues</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Venue Selection</h3>
+                        <p class="card-description">Access to stunning venues perfectly suited to your style, from
+                            elegant ballrooms to romantic outdoor settings.</p>
+                        <ul class="service-feature-list">
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Curated venue options</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Site visits</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Contract negotiation</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Layout planning</li>
+                        </ul>
+                    </div>
+                    <div class="service-footer">
+                        <a href="service-details.html" class="btn btn-primary service-premium-btn">Learn More
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path d="M9 18l6-6-6-6" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Catering -->
+                <div class="card service-card-premium fade-in" data-category="catering">
+                    <div class="card-img-wrapper">
+                        <img src="../assets/images/service-catering.png" alt="Catering" class="card-img">
+                        <span class="service-badge">Catering</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Exquisite Catering</h3>
+                        <p class="card-description">Exquisite culinary experiences with customizable menus to delight
+                            you and your guests with gourmet flavors.</p>
+                        <ul class="service-feature-list">
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Custom menu design</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Tasting sessions</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Dietary accommodations</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Professional service staff</li>
+                        </ul>
+                    </div>
+                    <div class="service-footer">
+                        <a href="service-details.html" class="btn btn-primary service-premium-btn">Learn More
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path d="M9 18l6-6-6-6" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Decoration -->
+                <div class="card service-card-premium fade-in" data-category="decor">
+                    <div class="card-img-wrapper">
+                        <img src="../assets/images/service-decor.png" alt="Decoration" class="card-img">
+                        <span class="service-badge">Decor</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Decoration & Design</h3>
+                        <p class="card-description">Beautiful, personalized decor that transforms your venue into a
+                            magical celebration space with unique touches.</p>
+                        <ul class="service-feature-list">
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Custom theme design</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Floral arrangements</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Lighting design</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Setup & breakdown</li>
+                        </ul>
+                    </div>
+                    <div class="service-footer">
+                        <a href="service-details.html" class="btn btn-primary service-premium-btn">Learn More
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path d="M9 18l6-6-6-6" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Videography -->
+                <div class="card service-card-premium fade-in" data-category="photography">
+                    <div class="card-img-wrapper">
+                        <img src="../assets/images/hero-wedding.png" alt="Videography" class="card-img">
+                        <span class="service-badge">Luxury</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Cinematic Videography</h3>
+                        <p class="card-description">Professional videography with drone footage, highlight reels, and
+                            full ceremony recording for lasting memories.</p>
+                        <ul class="service-feature-list">
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> 4K video quality</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Drone footage</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Highlight reel</li>
+                            <li><svg class="feature-icon" width="18" height="18" fill="none" stroke="currentColor"
+                                    stroke-width="2.5" viewBox="0 0 24 24">
+                                    <path d="M20 6L9 17l-5-5" />
+                                </svg> Full ceremony edit</li>
+                        </ul>
+                    </div>
+                    <div class="service-footer">
+                        <a href="service-details.html" class="btn btn-primary service-premium-btn">Learn More
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path d="M9 18l6-6-6-6" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section-wrapper">
+        <div class="container">
+            <div class="cta-card-premium cta-variant-teal fade-in">
+                <h2 style="margin-bottom: 1.5rem;">Ready to Get Started?</h2>
+                <p
+                    style="font-size: 1.125rem; color: var(--color-text-light); margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+                    Let's discuss your wedding vision and create a custom package for you
+                </p>
+                <div class="flex-center gap-md" style="flex-wrap: wrap;">
+                    <a href="contact.html" class="btn btn-primary"
+                        style="font-size: 1.125rem; padding: 1rem 2.5rem;">Book Consultation</a>
+                    <a href="pricing.html" class="btn btn-accent"
+                        style="font-size: 1.125rem; padding: 1rem 2.5rem;">View Pricing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Column 1: Brand -->
+                <div class="footer-section">
+                    <h3>
+                        <img src="../assets/images/logo.png" alt="Lovora Logo" width="32" height="32"
+                            style="border-radius: var(--radius-sm); object-fit: cover;">
+                        <span>Lovora</span>
+                    </h3>
+                    <p>Creating unforgettable moments and turning your dream wedding into reality. We specialize in
+                        comprehensive wedding planning and vendor coordination.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Pinterest">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 0C5.372 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146 1.124.347 2.317.535 3.554.535 6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="../index.html">Home 1</a>
+                    <a href="../home-2.html">Home 2</a>
+                    <a href="services.html">Services</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="dashboard.html">User Dashboard</a>
+                    <a href="admin-dashboard.html">Admin Dashboard</a>
+                </div>
+
+                <!-- Column 3: Pages -->
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <a href="about.html">About Us</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="coming-soon.html">Coming Soon</a>
+                    <a href="404.html">404 Page</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+
+                <!-- Column 4: Newsletter -->
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Stay updated with our latest wedding trends and exclusive offers.</p>
+                    <form id="newsletterForm" class="newsletter-form">
+                        <div class="footer-input-group">
+                            <input type="email" class="footer-input" placeholder="Email Address" required>
+                            <button type="submit" class="footer-submit">Subscribe</button>
+                        </div>
+                    </form>
+                    <p class="footer-tagline"
+                        style="font-size: 0.8rem; margin-top: 1rem; opacity: 0.6; font-style: italic;">Join 5,000+
+                        happy couples planning their big day.</p>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lovora. All rights reserved.</p>
+                <p>Designed with ❤️ for your special day</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

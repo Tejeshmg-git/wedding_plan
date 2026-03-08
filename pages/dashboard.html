@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="User Dashboard - Lovora">
+    <title>My Wedding Dashboard - Lovora</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="icon" type="image/png" href="../assets/images/logo.png">
+
+    <!-- Stylesheet -->
+
+</head>
+
+<body class="dashboard-layout">
+
+    <!-- Top Navigation Bar -->
+    <nav class="dashboard-topnav">
+        <div class="dashboard-topnav-left">
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+            <a href="../index.html" class="dashboard-brand" title="Back to Home">
+                <img src="../assets/images/logo.png" alt="Lovora Logo" width="28" height="28"
+                    style="border-radius: var(--radius-sm); object-fit: cover;">
+                <span class="brand-text">Lovora</span>
+            </a>
+        </div>
+        <div class="dashboard-topnav-center">
+            <h1 class="dashboard-title">Member Dashboard</h1>
+            <p class="dashboard-subtitle">Sarah & Michael's Wedding • June 15, 2026</p>
+        </div>
+        <div class="dashboard-topnav-right">
+            <button id="themeToggle" class="icon-btn" aria-label="Toggle theme" title="Toggle Dark Mode">
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
+                </svg>
+            </button>
+            <button id="rtlToggle" class="icon-btn" aria-label="Toggle RTL" title="Toggle RTL">
+                <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0 1 12 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 0 1 3 12c0-1.605.42-3.113 1.157-4.418" />
+                </svg>
+            </button>
+            <a href="../index.html" class="back-home-link" title="Home">
+                <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                </svg>
+                <span>Home</span>
+            </a>
+            <div class="user-menu">
+                <img src="https://ui-avatars.com/api/?name=Sarah+Johnson&background=D4A574&color=fff" alt="User"
+                    class="user-avatar">
+                <span class="user-name">Sarah</span>
+            </div>
+            <a href="login.html" class="btn-logout">Logout</a>
+        </div>
+    </nav>
+
+    <!-- Sidebar Navigation -->
+    <aside class="dashboard-sidenav">
+        <div class="sidenav-menu">
+            <a href="#" class="sidenav-item active" data-tab="overview">
+                <span class="sidenav-icon">🏠</span>
+                <span class="sidenav-label">Overview</span>
+            </a>
+            <a href="#" class="sidenav-item" data-tab="checklist">
+                <span class="sidenav-icon">✓</span>
+                <span class="sidenav-label">Checklist</span>
+            </a>
+            <a href="#" class="sidenav-item" data-tab="budget">
+                <span class="sidenav-icon">💰</span>
+                <span class="sidenav-label">Budget</span>
+            </a>
+            <a href="#" class="sidenav-item" data-tab="guests">
+                <span class="sidenav-icon">👥</span>
+                <span class="sidenav-label">Guests</span>
+            </a>
+            <a href="#" class="sidenav-item" data-tab="vendors">
+                <span class="sidenav-icon">🤝</span>
+                <span class="sidenav-label">Vendors</span>
+            </a>
+            <a href="#" class="sidenav-item" data-tab="timeline">
+                <span class="sidenav-icon">📅</span>
+                <span class="sidenav-label">Timeline</span>
+            </a>
+            <a href="#" class="sidenav-item" data-tab="gallery">
+                <span class="sidenav-icon">📸</span>
+                <span class="sidenav-label">Gallery</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <!-- OVERVIEW TAB -->
+        <div class="tab-content active" data-tab-content="overview">
+
+            <!-- Hero Stats -->
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="hero-stat-icon" style="background: linear-gradient(135deg, #D4A574, #C89563);">⏰</div>
+                    <div class="hero-stat-content">
+                        <div class="hero-stat-value">145</div>
+                        <div class="hero-stat-label">Days Until Wedding</div>
+                    </div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-icon" style="background: linear-gradient(135deg, #10B981, #059669);">✓</div>
+                    <div class="hero-stat-content">
+                        <div class="hero-stat-value">68%</div>
+                        <div class="hero-stat-label">Planning Complete</div>
+                    </div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-icon" style="background: linear-gradient(135deg, #8B5CF6, #7C3AED);">💸</div>
+                    <div class="hero-stat-content">
+                        <div class="hero-stat-value">₹2.8L</div>
+                        <div class="hero-stat-label">Budget Spent</div>
+                    </div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-icon" style="background: linear-gradient(135deg, #EC4899, #DB2777);">👥</div>
+                    <div class="hero-stat-content">
+                        <div class="hero-stat-value">85/120</div>
+                        <div class="hero-stat-label">Guests Confirmed</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="section-header">
+                <h2>Quick Actions</h2>
+            </div>
+            <div class="quick-actions">
+                <button class="quick-action-card">
+                    <span class="quick-action-icon">✓</span>
+                    <span class="quick-action-label">Add Task</span>
+                </button>
+                <button class="quick-action-card">
+                    <span class="quick-action-icon">👥</span>
+                    <span class="quick-action-label">Add Guest</span>
+                </button>
+                <button class="quick-action-card">
+                    <span class="quick-action-icon">💰</span>
+                    <span class="quick-action-label">Add Expense</span>
+                </button>
+                <button class="quick-action-card">
+                    <span class="quick-action-icon">🤝</span>
+                    <span class="quick-action-label">Find Vendor</span>
+                </button>
+            </div>
+
+            <!-- Two Column Layout -->
+            <div class="dashboard-grid">
+                <!-- Left Column -->
+                <div class="dashboard-col">
+                    <!-- Upcoming Tasks -->
+                    <div class="card-modern">
+                        <div class="card-header">
+                            <h3>Upcoming Tasks</h3>
+                            <a href="#" class="link-primary">View All</a>
+                        </div>
+                        <div class="task-list">
+                            <div class="task-item">
+                                <input type="checkbox" class="task-checkbox">
+                                <div class="task-info">
+                                    <div class="task-title">Book wedding photographer</div>
+                                    <div class="task-meta">Due: Feb 20, 2026</div>
+                                </div>
+                                <span class="task-priority high">High</span>
+                            </div>
+                            <div class="task-item">
+                                <input type="checkbox" class="task-checkbox">
+                                <div class="task-info">
+                                    <div class="task-title">Send invitations</div>
+                                    <div class="task-meta">Due: Mar 1, 2026</div>
+                                </div>
+                                <span class="task-priority medium">Medium</span>
+                            </div>
+                            <div class="task-item">
+                                <input type="checkbox" class="task-checkbox" checked>
+                                <div class="task-info">
+                                    <div class="task-title">Book venue</div>
+                                    <div class="task-meta">Completed</div>
+                                </div>
+                                <span class="task-priority low">Low</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Budget Overview -->
+                    <div class="card-modern">
+                        <div class="card-header">
+                            <h3>Budget Overview</h3>
+                            <a href="#" class="link-primary">Manage</a>
+                        </div>
+                        <div class="budget-summary">
+                            <div class="budget-bar">
+                                <div class="budget-bar-fill" style="width: 56%;"></div>
+                            </div>
+                            <div class="budget-details">
+                                <div class="budget-detail">
+                                    <span class="budget-label">Spent</span>
+                                    <span class="budget-value">₹2,80,000</span>
+                                </div>
+                                <div class="budget-detail">
+                                    <span class="budget-label">Remaining</span>
+                                    <span class="budget-value">₹2,20,000</span>
+                                </div>
+                                <div class="budget-detail">
+                                    <span class="budget-label">Total Budget</span>
+                                    <span class="budget-value">₹5,00,000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="dashboard-col">
+                    <!-- Vendors -->
+                    <div class="card-modern">
+                        <div class="card-header">
+                            <h3>Your Vendors</h3>
+                            <a href="#" class="link-primary">View All</a>
+                        </div>
+                        <div class="vendor-list">
+                            <div class="vendor-item">
+                                <div class="vendor-avatar"
+                                    style="background: linear-gradient(135deg, #D4A574, #C89563);">📸</div>
+                                <div class="vendor-info">
+                                    <div class="vendor-name">Perfect Moments Photography</div>
+                                    <div class="vendor-category">Photography</div>
+                                </div>
+                                <span class="vendor-status confirmed">Confirmed</span>
+                            </div>
+                            <div class="vendor-item">
+                                <div class="vendor-avatar"
+                                    style="background: linear-gradient(135deg, #EC4899, #DB2777);">🎵</div>
+                                <div class="vendor-info">
+                                    <div class="vendor-name">Harmony Events DJ</div>
+                                    <div class="vendor-category">Entertainment</div>
+                                </div>
+                                <span class="vendor-status pending">Pending</span>
+                            </div>
+                            <div class="vendor-item">
+                                <div class="vendor-avatar"
+                                    style="background: linear-gradient(135deg, #10B981, #059669);">🍰</div>
+                                <div class="vendor-info">
+                                    <div class="vendor-name">Sweet Dreams Bakery</div>
+                                    <div class="vendor-category">Catering</div>
+                                </div>
+                                <span class="vendor-status confirmed">Confirmed</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recent Activity -->
+                    <div class="card-modern">
+                        <div class="card-header">
+                            <h3>Recent Activity</h3>
+                        </div>
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <div class="activity-icon">✓</div>
+                                <div class="activity-content">
+                                    <div class="activity-text">Completed task: Book venue</div>
+                                    <div class="activity-time">2 hours ago</div>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">👥</div>
+                                <div class="activity-content">
+                                    <div class="activity-text">Added 5 new guests</div>
+                                    <div class="activity-time">Yesterday</div>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">💰</div>
+                                <div class="activity-content">
+                                    <div class="activity-text">Added expense: Venue deposit</div>
+                                    <div class="activity-time">2 days ago</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CHECKLIST TAB -->
+        <div class="tab-content" data-tab-content="checklist">
+            <div class="section-header">
+                <h2>Wedding Checklist</h2>
+                <button class="btn btn-primary">+ Add Task</button>
+            </div>
+            <div class="checklist-categories">
+                <div class="checklist-category">
+                    <h3 class="category-title">6+ Months Before</h3>
+                    <div class="task-list">
+                        <div class="task-item">
+                            <input type="checkbox" class="task-checkbox" checked>
+                            <div class="task-info">
+                                <div class="task-title">Set wedding date</div>
+                            </div>
+                        </div>
+                        <div class="task-item">
+                            <input type="checkbox" class="task-checkbox" checked>
+                            <div class="task-info">
+                                <div class="task-title">Create guest list</div>
+                            </div>
+                        </div>
+                        <div class="task-item">
+                            <input type="checkbox" class="task-checkbox">
+                            <div class="task-info">
+                                <div class="task-title">Book venue</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="checklist-category">
+                    <h3 class="category-title">3-6 Months Before</h3>
+                    <div class="task-list">
+                        <div class="task-item">
+                            <input type="checkbox" class="task-checkbox">
+                            <div class="task-info">
+                                <div class="task-title">Book photographer</div>
+                            </div>
+                        </div>
+                        <div class="task-item">
+                            <input type="checkbox" class="task-checkbox">
+                            <div class="task-info">
+                                <div class="task-title">Order wedding dress</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BUDGET TAB -->
+        <div class="tab-content" data-tab-content="budget">
+            <div class="section-header">
+                <h2>Budget Tracker</h2>
+                <button class="btn btn-primary">+ Add Expense</button>
+            </div>
+            <div class="budget-overview-card">
+                <div class="budget-circle">
+                    <svg viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="45" fill="none" stroke="var(--color-border)" stroke-width="10" />
+                        <circle cx="50" cy="50" r="45" fill="none" stroke="var(--color-primary)" stroke-width="10"
+                            stroke-dasharray="282.7" stroke-dashoffset="124.4" transform="rotate(-90 50 50)" />
+                    </svg>
+                    <div class="budget-circle-text">
+                        <div class="budget-percentage">56%</div>
+                        <div class="budget-label">Spent</div>
+                    </div>
+                </div>
+                <div class="budget-stats">
+                    <div class="budget-stat-item">
+                        <div class="budget-stat-label">Total Budget</div>
+                        <div class="budget-stat-value">₹5,00,000</div>
+                    </div>
+                    <div class="budget-stat-item">
+                        <div class="budget-stat-label">Spent</div>
+                        <div class="budget-stat-value" style="color: var(--color-primary);">₹2,80,000</div>
+                    </div>
+                    <div class="budget-stat-item">
+                        <div class="budget-stat-label">Remaining</div>
+                        <div class="budget-stat-value" style="color: #10B981;">₹2,20,000</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- GUESTS TAB -->
+        <div class="tab-content" data-tab-content="guests">
+            <div class="section-header">
+                <h2>Guest List</h2>
+                <button class="btn btn-primary">+ Add Guest</button>
+            </div>
+            <div class="guest-stats">
+                <div class="guest-stat">
+                    <div class="guest-stat-value">120</div>
+                    <div class="guest-stat-label">Total Invited</div>
+                </div>
+                <div class="guest-stat">
+                    <div class="guest-stat-value">85</div>
+                    <div class="guest-stat-label">Confirmed</div>
+                </div>
+                <div class="guest-stat">
+                    <div class="guest-stat-value">35</div>
+                    <div class="guest-stat-label">Pending</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- VENDORS TAB -->
+        <div class="tab-content" data-tab-content="vendors">
+            <div class="section-header">
+                <h2>Vendors</h2>
+                <button class="btn btn-primary">+ Add Vendor</button>
+            </div>
+            <p style="color: var(--color-text-light); margin-top: 2rem;">Manage your wedding vendors here...</p>
+        </div>
+
+        <!-- TIMELINE TAB -->
+        <div class="tab-content" data-tab-content="timeline">
+            <div class="section-header">
+                <h2>Wedding Timeline</h2>
+            </div>
+            <p style="color: var(--color-text-light); margin-top: 2rem;">Plan your wedding day timeline...</p>
+        </div>
+
+        <!-- GALLERY TAB -->
+        <div class="tab-content" data-tab-content="gallery">
+            <div class="section-header">
+                <h2>Photo Gallery</h2>
+                <button class="btn btn-primary">+ Upload Photos</button>
+            </div>
+            <p style="color: var(--color-text-light); margin-top: 2rem;">Your wedding photos and inspiration...</p>
+        </div>
+
+    </main>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>
