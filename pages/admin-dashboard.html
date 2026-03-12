@@ -15,7 +15,7 @@
     <link rel="icon" type="image/png" href="../assets/images/logo.png">
 
     <!-- Stylesheet -->
-    
+
 </head>
 
 <body class="dashboard-layout">
@@ -29,7 +29,8 @@
                 </svg>
             </button>
             <a href="../index.html" class="dashboard-brand" title="Back to Home">
-                <img src="../assets/images/logo.png" alt="Lovora Logo" width="28" height="28" style="border-radius: var(--radius-sm); object-fit: cover;">
+                <img src="../assets/images/logo.png" alt="Lovora Logo" width="28" height="28"
+                    style="border-radius: var(--radius-sm); object-fit: cover;">
                 <span class="brand-text">Lovora</span>
             </a>
         </div>
@@ -68,13 +69,18 @@
                     class="user-avatar">
                 <span class="user-name">Admin</span>
             </div>
-            <a href="login.html" class="btn-logout">Logout</a>
         </div>
     </nav>
 
     <!-- Sidebar Navigation -->
     <aside class="dashboard-sidenav">
         <div class="sidenav-menu">
+            <a href="../index.html" class="sidenav-item back-nav">
+                <span class="sidenav-icon">⬅️</span>
+                <span class="sidenav-label">Back to Home</span>
+            </a>
+            <div class="sidenav-divider"></div>
+
             <a href="#" class="sidenav-item active" data-tab="overview">
                 <span class="sidenav-icon">📊</span>
                 <span class="sidenav-label">Overview</span>
@@ -103,6 +109,12 @@
             <a href="#" class="sidenav-item" data-tab="settings">
                 <span class="sidenav-icon">⚙️</span>
                 <span class="sidenav-label">Settings</span>
+            </a>
+
+            <div class="sidenav-divider"></div>
+            <a href="login.html" class="sidenav-item logout-nav">
+                <span class="sidenav-icon">🚪</span>
+                <span class="sidenav-label">Logout</span>
             </a>
         </div>
     </aside>
@@ -673,11 +685,3 @@
 </body>
 
 </html>
-
-
-
-
-
-
-
-

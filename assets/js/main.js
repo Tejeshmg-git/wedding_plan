@@ -60,6 +60,22 @@ updateThemeIcon(savedTheme);
 const menuToggle = document.getElementById('menuToggle');
 const navMenu = document.getElementById('navMenu');
 
+// Initialize Mobile Back Link if not present
+if (menuToggle && navMenu && !navMenu.querySelector('.mobile-back-link')) {
+    const mobileBack = document.createElement('li');
+    mobileBack.className = 'mobile-back-link';
+    mobileBack.innerHTML = `
+        <a href="#" class="nav-link">
+            <span style="font-size: 1.2rem; margin-right: 0.5rem;">⬅</span> Back to Page
+        </a>
+    `;
+    mobileBack.querySelector('a').addEventListener('click', (e) => {
+        e.preventDefault();
+        menuToggle.click();
+    });
+    navMenu.prepend(mobileBack);
+}
+
 if (menuToggle && navMenu) {
     menuToggle.addEventListener('click', () => {
         navMenu.classList.toggle('active');
